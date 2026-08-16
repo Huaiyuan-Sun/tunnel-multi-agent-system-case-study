@@ -1,0 +1,19 @@
+{
+  "solver": "Abaqus/Standard 2025",
+  "job_name": "tunnel_f989562a3732",
+  "solver_status": "completed",
+  "final_radial_displacement_mm": 3.8754,
+  "horizontal_convergence_mm": 0.8986,
+  "crown_settlement_mm": 2.913,
+  "invert_heave_mm": 1.1398,
+  "support_pressure_mpa": 1.1004,
+  "plastic_zone_ratio": 0,
+  "plastic_zone_evaluation_method": "Abaqus elastic stress field with posterior Mohr-Coulomb strength-index estimation",
+  "max_equivalent_plastic_strain": 0,
+  "rock_strength_utilization": 0.9196,
+  "shotcrete_stress_mpa": 22.3515,
+  "steel_stress_mpa": 149.0101,
+  "bolt_force_kn": 108.7057,
+  "overall_safety_factor": 1.5659,
+  "max_rock_mises_mpa": 2.6544
+}

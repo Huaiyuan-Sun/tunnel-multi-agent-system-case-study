@@ -1,0 +1,217 @@
+{
+  "file_count": 42,
+  "total_bytes": 5393793,
+  "hash_algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "abaqus_model/odb_results.json",
+      "bytes": 2623379,
+      "sha256": "20bba53124a862b80be5fac4eb26bafd76b319c027d0457e1c1b20dd87a3d22a"
+    },
+    {
+      "path": "abaqus_model/README.md",
+      "bytes": 420,
+      "sha256": "dd39ab9913795e2c97f4a405b3df24c0d84ef29d8fb6b4c2f5499907bf34a032"
+    },
+    {
+      "path": "abaqus_model/tunnel_model.inp",
+      "bytes": 695165,
+      "sha256": "49050debe786675e05bead6ead94a241d40bb180bd6a6422e10f246f0fa3d5f0"
+    },
+    {
+      "path": "agents/A1_survey_report_retrieval.json",
+      "bytes": 551,
+      "sha256": "e2842e910d86ad5476dd2df94c69b2f4c2f5ae34032f5fdd91665ddc16f4fcc6"
+    },
+    {
+      "path": "agents/A1_survey_report_retrieval.md",
+      "bytes": 490,
+      "sha256": "8a9993c7b1a466470e9b38c8c372c97a15d5da5f82fa9a84d4db50a43a0fd773"
+    },
+    {
+      "path": "agents/A2_TEM_semantic_translation.json",
+      "bytes": 2141,
+      "sha256": "b5893625f4ad4a116687bcf9d61acc8079e121da32f952c392b766111dbad0ba"
+    },
+    {
+      "path": "agents/A2_TEM_semantic_translation.md",
+      "bytes": 2090,
+      "sha256": "e9e54db9a59a2701c1570015a4aa5578de7a45765137558d8de668e35062a8f5"
+    },
+    {
+      "path": "agents/A3_GPR_semantic_translation.json",
+      "bytes": 845,
+      "sha256": "afa5c236f3da06c301618a7795acbb49c032cfd54a1b84fe43e8ca991ab352ba"
+    },
+    {
+      "path": "agents/A3_GPR_semantic_translation.md",
+      "bytes": 794,
+      "sha256": "a309bd10d60d89036f0edc1f8c13d7542de4dc83f5733ab612be37c33558751f"
+    },
+    {
+      "path": "agents/A4_tunnel_face_recognition.json",
+      "bytes": 1232,
+      "sha256": "5fa10feb478ea136e1a23d606032c60dc216c3837faaeb3e00c28d1fbcff4238"
+    },
+    {
+      "path": "agents/A4_tunnel_face_recognition.md",
+      "bytes": 1176,
+      "sha256": "d959a52dc18debac90b58b2cf5348e63ea8ccaa0c395f89bb938db19f2ead2fe"
+    },
+    {
+      "path": "agents/A5_explainability_trace.md",
+      "bytes": 15317,
+      "sha256": "969369887b7870aaf3ed3141b4ad3df33ea2c51d69198ec26c033823b022219b"
+    },
+    {
+      "path": "agents/A5_integrated_geological_analysis.json",
+      "bytes": 1151,
+      "sha256": "b546bb7c940b15153103e97e4d323d62044dbf5b000644f6c5c3dc69fc2a4918"
+    },
+    {
+      "path": "agents/A5_integrated_geological_analysis.md",
+      "bytes": 1095,
+      "sha256": "840a75acff0e77e16dbaf95a24add6daa45b70918bb9a88034f830a1a5239a2d"
+    },
+    {
+      "path": "agents/A6_complete_design_output.md",
+      "bytes": 7767,
+      "sha256": "1e14d206ad6b70371e6918ef56222bc1faf167989e6fcdce3263b4c262eb8869"
+    },
+    {
+      "path": "agents/A6_excavation_support_design.json",
+      "bytes": 595,
+      "sha256": "37d4b5e84448d26d25ac2d26320100925c9ae23e8548d0ae5f3ace9942993903"
+    },
+    {
+      "path": "agents/A6_excavation_support_design.md",
+      "bytes": 544,
+      "sha256": "0aa3de3922b62dc22b9514fc95defae8c39d626247c07fc7957e76380aa174c6"
+    },
+    {
+      "path": "agents/A7_abaqus_validation.json",
+      "bytes": 422,
+      "sha256": "465b3ba63ed1722ba26f8b5c6c1b045c75de27f279e9564807c61242dacc6bc7"
+    },
+    {
+      "path": "agents/A7_abaqus_validation.md",
+      "bytes": 376,
+      "sha256": "2cae49be8c5ef3717565fe624e2ea0655db0c4552f4ec61162414bc731f4f067"
+    },
+    {
+      "path": "agents/A7_complete_simulation_output.md",
+      "bytes": 19104,
+      "sha256": "b6f8a43b2d2acf1a562b1d559b28c80e92f5943074a57106bf79b16e8455041b"
+    },
+    {
+      "path": "data/A6_parameter_package_after_engineer_review.json",
+      "bytes": 5709,
+      "sha256": "e670c3ca1386584ba398616412c53392b1c46eeff2fa9a5666e4a45143e9734c"
+    },
+    {
+      "path": "data/A6_parameter_package_original.json",
+      "bytes": 1153,
+      "sha256": "9ad2107cd7269e527bbf681a192d6f60349fc192a98674ceb6a3509e0c770081"
+    },
+    {
+      "path": "data/A7_actual_input_parameters.json",
+      "bytes": 635,
+      "sha256": "e97d38e81e806cd6b5a3e334e21cac7021b9c626138c1106981cc164fd27eaf4"
+    },
+    {
+      "path": "data/A7_compliance_checks.json",
+      "bytes": 1679,
+      "sha256": "9274bae125e5d486f7161f6a8cd9a11134b08096c3afaaa740df7ebb2f5dbec5"
+    },
+    {
+      "path": "data/A7_compliance_summary.json",
+      "bytes": 339,
+      "sha256": "19b01a31310c361912cb6e0bed05a6b2ea7279e1a5053b6cc48a72eaaa71e348"
+    },
+    {
+      "path": "data/A7_key_results.json",
+      "bytes": 691,
+      "sha256": "ba09f7a01d61ae554063c8682a02e406dd05bcb9a2c3bc8ed205b12fae48b04f"
+    },
+    {
+      "path": "data/agent_outputs.json",
+      "bytes": 7151,
+      "sha256": "eb196c894283a38d975b5e72a7314a57d2f9092aaf1a118ed8eadfad7515899b"
+    },
+    {
+      "path": "data/case_inputs.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "data/platform_export.json",
+      "bytes": 59279,
+      "sha256": "d593593a5284db0e5fa24cb749cf1b77766cc1e67af65a44847668dc06329199"
+    },
+    {
+      "path": "data/survey_database_hit.json",
+      "bytes": 9590,
+      "sha256": "e628e447d48d1f2692f0ee31c634805b507e5fb51d87909fda6471f7e3009200"
+    },
+    {
+      "path": "images/abaqus/compliance_summary.png",
+      "bytes": 167691,
+      "sha256": "7106208ead0d64eed91c4909e89eaf7d599fc07a05950bab65f7e65c692e463a"
+    },
+    {
+      "path": "images/abaqus/convergence_history.png",
+      "bytes": 65276,
+      "sha256": "7230e1c420658ae535ced475c110e94ed3965806870494e4bf97dff4ae662ef9"
+    },
+    {
+      "path": "images/abaqus/mises_stress.png",
+      "bytes": 116181,
+      "sha256": "5b446bde0b1222ff1af556899fc79e9d6b12c8b2924cc5d90893b4609176eeac"
+    },
+    {
+      "path": "images/abaqus/total_displacement.png",
+      "bytes": 136913,
+      "sha256": "d0239e6ab95f629b1c69a03a1b9a35011ffb69a998d36a8b3eba989c1e9630fb"
+    },
+    {
+      "path": "images/abaqus/yield_index.png",
+      "bytes": 115441,
+      "sha256": "18345c23502be07f1f3e3546463d363845b759a9993ae29f86de60df8b24b066"
+    },
+    {
+      "path": "images/perception/GPR_line_1_annotated.png",
+      "bytes": 426119,
+      "sha256": "69d52de0a9dafb3cb72d5a58cde4367002f1d8b43814edd96871c91822bfc0bb"
+    },
+    {
+      "path": "images/perception/GPR_line_2_annotated.png",
+      "bytes": 452645,
+      "sha256": "253b0ad75fccd185839c9aff8e4d5779c77af66b1c661dd2d54357be577393bc"
+    },
+    {
+      "path": "images/perception/TEM_left_right_annotated.png",
+      "bytes": 171475,
+      "sha256": "c5dc6dc842abdd4108df96295c0d7cc199863c05f65babea93f1ce77d21005d9"
+    },
+    {
+      "path": "images/perception/TEM_upper_lower_annotated.png",
+      "bytes": 144101,
+      "sha256": "7df4f0a06b68c78d71d1d9030579fa11aa79e9e43d00bd2863f016b3622b4913"
+    },
+    {
+      "path": "images/platform/platform_results_view.png",
+      "bytes": 75103,
+      "sha256": "b66ca4d7a4a8a6c99c3707b6e28fbd1deb70e68eefb2e469e97d858c731bca79"
+    },
+    {
+      "path": "images/platform/platform_workflow_view.png",
+      "bytes": 59694,
+      "sha256": "1064421158581ce623f290afc358da28c579ea135d106a29b04d4de739a5b220"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2270,
+      "sha256": "7cdec2bd358a2d88c195789eda58ec2d564f890e451836c1de1228aa92d0219c"
+    }
+  ]
+}

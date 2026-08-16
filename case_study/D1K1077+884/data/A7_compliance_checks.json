@@ -1,0 +1,83 @@
+[
+  {
+    "name": "crown settlement",
+    "value": 2.913,
+    "limit": 30,
+    "unit": "mm",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.0971
+  },
+  {
+    "name": "horizontal convergence",
+    "value": 0.8986,
+    "limit": 40,
+    "unit": "mm",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.0225
+  },
+  {
+    "name": "invert heave",
+    "value": 1.1398,
+    "limit": 25,
+    "unit": "mm",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.0456
+  },
+  {
+    "name": "shotcrete equivalent compressive stress",
+    "value": 22.3515,
+    "limit": 23.3333,
+    "unit": "MPa",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.9579
+  },
+  {
+    "name": "steel rib equivalent stress",
+    "value": 149.0101,
+    "limit": 300,
+    "unit": "MPa",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.4967
+  },
+  {
+    "name": "single-bolt equivalent axial force",
+    "value": 108.7057,
+    "limit": 120,
+    "unit": "kN",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.9059
+  },
+  {
+    "name": "combined support minimum safety factor",
+    "value": 1.5659,
+    "limit": 1.5,
+    "unit": "",
+    "operator": ">=",
+    "passed": true,
+    "utilization": 0.9579
+  },
+  {
+    "name": "maximum rock Mises / strength index",
+    "value": 0.9196,
+    "limit": 1,
+    "unit": "",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0.9196
+  },
+  {
+    "name": "estimated yielded-element ratio",
+    "value": 0,
+    "limit": 0.8,
+    "unit": "",
+    "operator": "<=",
+    "passed": true,
+    "utilization": 0
+  }
+]

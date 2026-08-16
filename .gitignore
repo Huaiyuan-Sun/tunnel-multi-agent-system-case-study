@@ -1,0 +1,13 @@
+.env
+*.env
+*.log
+*.odb
+*.com
+*.dat
+*.msg
+*.prt
+*.sta
+platform-full-page.png
+current_platform_export.json
+survey_database_hit.json
+__pycache__/

@@ -1,0 +1,7 @@
+{
+  "overall_passed": true,
+  "failed_count": 0,
+  "failed_items": [],
+  "basis": "Abaqus/Standard ODB displacement and stress results, equivalent support internal forces, and A6 acceptance criteria.",
+  "engineering_note": "The model satisfies the configured controls. Field monitoring and parameter inversion remain necessary."
+}

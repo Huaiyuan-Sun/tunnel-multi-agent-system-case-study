@@ -1,0 +1,13 @@
+{
+  "agent_id": "A7",
+  "error": "",
+  "inputs": [
+    "support_design_request_id=f2165a78-1ae2-47b4-b139-0cf5ed0c916a"
+  ],
+  "name": "数值模拟验证Agent",
+  "outputs": [
+    "Abaqus数值模拟与合规性校核已完成；当前统一开挖支护参数满足控制指标。"
+  ],
+  "role": "接收开挖支护方案，将方案带入Abaqus进行验证并自动后处理。",
+  "status": "completed"
+}
